@@ -1,0 +1,10 @@
+[project]
+name = "finresearch-mcp"
+version = "0.2.0"
+description = "A Model Context Protocol server for SEC EDGAR financial research"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.28.1",
+]
